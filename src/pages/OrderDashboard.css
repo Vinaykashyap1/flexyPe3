@@ -1,0 +1,302 @@
+/* ===============================
+   PAGE WRAPPER
+================================ */
+.dashboard-container {
+  width: 100vw;
+  min-height: 100vh;
+  background-color: #f4f6f8;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   CENTERED CONTENT
+================================ */
+.dashboard-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* ===============================
+   GRID LAYOUT (MAIN + ADS)
+================================ */
+.layout-grid {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  gap: 24px;
+}
+
+/* ===============================
+   COMMON CARD
+================================ */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   HEADINGS
+================================ */
+.card-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.card-subtitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+/* ===============================
+   TEXT
+================================ */
+.muted-text {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.eta {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ===============================
+   ORDER TIMELINE
+================================ */
+.timeline {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.timeline span {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 20px;
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.timeline .active {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* ===============================
+   TIPS LIST
+================================ */
+.tips-list {
+  margin-top: 12px;
+  padding-left: 18px;
+}
+
+.tips-list li {
+  margin-bottom: 8px;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+.primary-btn {
+  margin-top: 14px;
+  padding: 12px 20px;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.primary-btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.25);
+}
+
+.secondary-btn {
+  padding: 12px 20px;
+  background: transparent;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  cursor: pointer;
+}
+
+.secondary-btn:hover {
+  background-color: #f3f4f6;
+}
+
+/* ===============================
+   BUTTON GROUP
+================================ */
+.btn-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+/* ===============================
+   UPSELL CARD
+================================ */
+.upsell-card {
+  background-color: #eef2ff;
+  border: 1px solid #c7d2fe;
+  position: relative;
+}
+
+.upsell-card::before {
+  content: "Recommended";
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* ===============================
+   ADVERTISEMENT COLUMN
+================================ */
+.ad-column {
+  width: 100%;
+  background: linear-gradient(
+    180deg,
+    #5f7685 0%,
+    #f0f9ff 100%
+  );
+  padding: 16px;
+  border-radius: 20px;
+
+  /* Stack ad sections vertically */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===============================
+   AD CARD
+================================ */
+.ad-card {
+  background: #755555;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  border: 1px dashed #dbeafe;
+  position: sticky;
+  top: 20px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.ad-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* ===============================
+   AD ITEMS (ONE BY ONE)
+================================ */
+.ad-item {
+  width: 80%;
+  display: block;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background-color: #eff6ff;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #1f2937;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.ad-item:last-child {
+  margin-bottom: 0;
+}
+
+.ad-item:hover {
+  background-color: #dbeafe;
+}
+
+/* ===============================
+   AD BUTTON
+================================ */
+.ad-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.ad-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 1024px) {
+  .layout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ad-column {
+    order: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 20px 12px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card-title {
+    font-size: 20px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .btn-group button {
+    width: 100%;
+  }
+}

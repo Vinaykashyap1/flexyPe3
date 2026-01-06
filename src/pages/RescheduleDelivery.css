@@ -1,0 +1,213 @@
+.reschedule-container {
+  min-height: 100vh;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  width: 100vw;
+}
+
+.reschedule-content {
+  width: 100%;
+  max-width: 600px;
+  background: #302929;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.page-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.section input,
+.section select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.pricing-section {
+  margin-top: 28px;
+}
+
+.pricing-section h3 {
+  font-size: 18px;
+  margin-bottom: 14px;
+  color: aqua;
+}
+.abcd{
+    color: #4d6ba8;
+}
+.plan-card {
+  border: 2px solid #1f2530;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 14px;
+  cursor: pointer;
+  transition: border 0.2s ease, background 0.2s ease;
+}
+
+.plan-card h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.plan-card p {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.plan-card span {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.plan-card.active {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.cancel-btn {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.confirm-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.confirm-btn:hover {
+  background-color: #1d4ed8;
+}
+
+@media (max-width: 480px) {
+  .action-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .cancel-btn,
+  .confirm-btn {
+    width: 100%;
+  }
+}
+
+
+/* ===== CONTAINER ===== */
+/* .reschedule-container {
+  min-height: 100vh;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  width: 100vw;
+}
+
+/* ===== 70–30 LAYOUT ===== */
+.reschedule-layout {
+  display: grid;
+  grid-template-columns: 70% 30%;
+  gap: 24px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* ===== LEFT CONTENT ===== */
+.reschedule-content {
+  background: #272020;
+  padding: 32px;
+  border-radius: 20px;
+}
+
+/* ===== RIGHT ADS COLUMN ===== */
+.reschedule-ads {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: linear-gradient(180deg, #497490 0%, #497797 100%);
+  padding: 16px;
+  border-radius: 20px;
+} */
+
+/* ===== ADS CARD ===== */
+.ads-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.ads-card.highlight {
+  border: 1px solid #3b404c;
+}
+
+/* ===== ADS ITEMS ===== */
+.ads-item {
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #eff6ff;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #497490;
+}
+
+/* ===== ADS BUTTON ===== */
+.ads-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .reschedule-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .reschedule-ads {
+    order: 2;
+  }
+}
